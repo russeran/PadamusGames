@@ -428,31 +428,110 @@ body {
 }
 
 .panel-card h3 {
-  margin: 0 0 8px;
+  margin: 0 0 12px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #6a8ba8;
+}
+
+.panel-card h4 {
+  margin: 12px 0 6px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #6a8ba8;
 }
 
 .panel-card button {
   margin-top: 8px;
-  padding: 10px 12px;
+  padding: 9px 14px;
   border-radius: 10px;
   border: none;
   background: #2b7cff;
   color: #fff;
   cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  transition: background 0.15s ease, box-shadow 0.15s ease, transform 0.1s ease;
+}
+
+.panel-card button:hover {
+  background: #4490ff;
+  box-shadow: 0 4px 14px rgba(43, 124, 255, 0.35);
+}
+
+.panel-card button:active {
+  transform: scale(0.97);
 }
 
 .panel-card button.secondary {
-  background: #2a3a4d;
+  background: #243040;
+  color: #c0d0e0;
+}
+
+.panel-card button.secondary:hover {
+  background: #2e3e52;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.panel-card button.success {
+  background: #1a6b42;
+}
+
+.panel-card button.success:hover {
+  background: #228050;
+  box-shadow: 0 4px 14px rgba(26, 107, 66, 0.4);
+}
+
+.panel-card button.warning {
+  background: #8a5200;
+}
+
+.panel-card button.warning:hover {
+  background: #a06100;
+  box-shadow: 0 4px 14px rgba(138, 82, 0, 0.4);
+}
+
+.panel-card button.danger {
+  background: #8b2020;
+}
+
+.panel-card button.danger:hover {
+  background: #a82828;
+  box-shadow: 0 4px 14px rgba(139, 32, 32, 0.4);
 }
 
 .panel-card input {
   width: 100%;
   margin-top: 8px;
-  padding: 8px 10px;
+  padding: 9px 11px;
   border-radius: 8px;
   border: 1px solid #2a3a4d;
   background: #0f141c;
   color: #e6edf5;
+  font-size: 13px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  outline: none;
+}
+
+.panel-card input:focus {
+  border-color: #2b7cff;
+  box-shadow: 0 0 0 3px rgba(43, 124, 255, 0.18);
+}
+
+.panel-card p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #c0d0e0;
+  line-height: 1.5;
+}
+
+.panel-card > p:first-of-type {
+  margin-top: 0;
 }
 
 .row {

@@ -713,6 +713,7 @@ const App = () => {
               </button>
               <button
                 type="button"
+                className="success"
                 onClick={() => {
                   triggerLocalAction("call");
                   sendWs({ type: "call" });
@@ -722,6 +723,7 @@ const App = () => {
               </button>
               <button
                 type="button"
+                className="warning"
                 onClick={() => {
                   const amount = Number(betAmount);
                   triggerLocalAction("bet", amount);
@@ -732,6 +734,7 @@ const App = () => {
               </button>
               <button
                 type="button"
+                className="danger"
                 onClick={() => {
                   triggerLocalAction("fold");
                   sendWs({ type: "fold" });
@@ -745,7 +748,7 @@ const App = () => {
             <h3>Wallet</h3>
             <p>Chips: {wallet?.chips ?? "-"}</p>
             <p>Tokens: {wallet?.tokens ?? "-"}</p>
-            <button type="button" onClick={fetchWallet}>
+            <button type="button" onClick={() => void fetchWallet()}>
               Refresh Wallet
             </button>
           </div>
